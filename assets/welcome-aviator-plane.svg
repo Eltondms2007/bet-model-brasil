@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Avião festivo em voo</title>
+  <desc id="desc">Ilustração original de um avião vermelho cruzando um céu noturno com neve e fogos coloridos.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#071521"/><stop offset=".58" stop-color="#102c32"/><stop offset="1" stop-color="#18311e"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#c4f45e" stop-opacity=".48"/><stop offset="1" stop-color="#c4f45e" stop-opacity="0"/></radialGradient>
+    <linearGradient id="plane" x2="0" y2="1"><stop stop-color="#ff6862"/><stop offset=".45" stop-color="#eb2634"/><stop offset="1" stop-color="#971122"/></linearGradient>
+    <linearGradient id="wing" x2="1" y2=".4"><stop stop-color="#ff8580"/><stop offset=".6" stop-color="#f23543"/><stop offset="1" stop-color="#a91627"/></linearGradient>
+    <linearGradient id="trail" x2="1"><stop stop-color="#a8ed33" stop-opacity="0"/><stop offset=".45" stop-color="#a8ed33" stop-opacity=".75"/><stop offset="1" stop-color="#8fe9ff" stop-opacity=".08"/></linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+    <filter id="shine"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="520" fill="url(#sky)"/>
+  <circle cx="815" cy="245" r="260" fill="url(#glow)" filter="url(#blur)"/>
+  <path d="M0 392 Q195 340 370 405T730 390t470-12v142H0Z" fill="#0b1b1d"/>
+  <path d="M0 441 Q203 375 386 448t367-7 447 4" fill="none" stroke="#87b94a" stroke-opacity=".16" stroke-width="3"/>
+  <path d="M0 32 Q180 108 368 40T760 48t440-4" fill="none" stroke="#31552c" stroke-width="13" opacity=".8"/>
+  <path d="M0 32 Q180 108 368 40T760 48t440-4" fill="none" stroke="#729d3d" stroke-width="2" opacity=".8"/>
+  <g stroke="#729d3d" stroke-width="2" opacity=".9"><path d="m62 46 19 20m-8-31 12 22m66 30 18 20m-7-31 12 22m69 9 10 26m3-38 6 26m71-36 4 29m17-36-2 25m72-32-7 27m24-34-12 25m90-20-15 22m31-29-19 21m90-9-17 19m33-27-20 20m96-11-18 19m34-27-20 20m92-4-19 20m34-28-20 21m91-15-14 23m30-31-18 24m92-8-16 23m31-31-19 23m85-2-16 24m32-33-19 24"/></g>
+  <g filter="url(#shine)"><circle cx="108" cy="70" r="7" fill="#f5464f"/><circle cx="221" cy="91" r="7" fill="#f4c44f"/><circle cx="344" cy="54" r="7" fill="#a8ed33"/><circle cx="493" cy="42" r="7" fill="#ff5960"/><circle cx="631" cy="44" r="7" fill="#f4c44f"/><circle cx="785" cy="45" r="7" fill="#a8ed33"/><circle cx="927" cy="49" r="7" fill="#ff5960"/><circle cx="1080" cy="47" r="7" fill="#f4c44f"/></g>
+  <g fill="none" stroke-linecap="round" opacity=".65">
+    <path d="M12 165 Q230 95 492 143" stroke="url(#trail)" stroke-width="3"/>
+    <path d="M26 188 Q250 135 435 174" stroke="#9deaff" stroke-opacity=".25" stroke-width="2"/>
+    <path d="M770 100 Q940 61 1175 116" stroke="#b8f04c" stroke-opacity=".34" stroke-width="2"/>
+    <path d="M865 385 Q1040 335 1183 370" stroke="#9deaff" stroke-opacity=".25" stroke-width="2"/>
+  </g>
+  <g fill="#e4f4d4" opacity=".9">
+    <circle cx="115" cy="86" r="3"/><circle cx="254" cy="289" r="2"/><circle cx="388" cy="69" r="2.5"/><circle cx="1010" cy="210" r="3"/><circle cx="1090" cy="75" r="2"/><circle cx="920" cy="446" r="2.5"/>
+  </g>
+  <g stroke="#c2f35a" stroke-width="2" stroke-linecap="round" opacity=".9" filter="url(#shine)">
+    <path d="M1030 142v30M1015 157h30M1030 146l-10 10 10 10 10-10Z" fill="none"/>
+    <path d="M185 353v24M173 365h24M185 353l12 12-12 12-12-12Z" fill="none"/>
+  </g>
+  <g stroke="#ffb74f" stroke-width="3" stroke-linecap="round" opacity=".9">
+    <path d="M1054 273v45M1032 295h45M1038 279l32 32M1070 279l-32 32"/>
+    <path d="M1054 273v45M1032 295h45M1038 279l32 32M1070 279l-32 32" stroke="#ffb74f" stroke-width="11" opacity=".12" filter="url(#blur)"/>
+  </g>
+  <g fill="#eff7dd" opacity=".9">
+    <path d="M87 228v12m-6-6h12m-10-4 8 8m0-8-8 8"/><path d="M1131 424v12m-6-6h12m-10-4 8 8m0-8-8 8"/>
+  </g>
+  <path d="M140 315 C312 236 440 199 585 202 C706 204 846 183 1030 120" fill="none" stroke="#a8ed33" stroke-width="26" stroke-linecap="round" opacity=".09" filter="url(#blur)"/>
+  <path d="M140 315 C312 236 440 199 585 202 C706 204 846 183 1030 120" fill="none" stroke="url(#trail)" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(572 221) rotate(-13)" stroke="#6f101d" stroke-linejoin="round" stroke-width="5">
+    <path d="M-245 7 C-207-10-145-20-76-18L124-14 213 0 128 18-76 18C-145 20-207 15-245 7Z" fill="url(#plane)"/>
+    <path d="M-75 0 5-93 50-96 18-5 91 10 50 25-18 15-82 12Z" fill="url(#wing)"/>
+    <path d="M-82 7-15 60 18 60-4 10Z" fill="#c91f31"/>
+    <path d="M-210 3-261-43-235-48-177-7M-215 10-267 42-239 47-177 18" fill="#ed3341"/>
+    <path d="M-105-10-81-41-40-42-60-10Z" fill="#b9edff" stroke="#314b59" stroke-width="4"/>
+    <path d="M205-4 237-13 237 13 205 5Z" fill="#f6b34a" stroke="#761520"/>
+    <path d="M248-51v102M256-40v80" stroke="#d4efff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-24-4 2-12 20-10 7-2Z" fill="#fff5d5" stroke="none" opacity=".8"/>
+    <circle cx="-25" cy="12" r="5" fill="#ffd362" stroke="none"/>
+  </g>
+  <g fill="#b8ed51" opacity=".8"><circle cx="432" cy="125" r="4"/><circle cx="760" cy="330" r="3"/><circle cx="920" cy="156" r="3"/></g>
+</svg>

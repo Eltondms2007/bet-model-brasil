@@ -1,0 +1,9 @@
+{
+  "name": "pixdebet",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node api/server.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

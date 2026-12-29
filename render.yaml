@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: pixdebet
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: ADMIN_SETUP_KEY
+        sync: false
+      - key: FAMILY_INVITE_CODE
+        sync: false
+      - key: CPF_HASH_SECRET
+        sync: false
+      - key: NODE_ENV
+        value: production

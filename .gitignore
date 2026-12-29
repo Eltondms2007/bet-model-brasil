@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Local secrets and runtime files
+.env
+.env.*
+!.env.example
+*.log
+*.bak
+*.tar.gz
+*.zip
