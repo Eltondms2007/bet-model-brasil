@@ -1,4 +1,4 @@
-# PIXDEBET Family Demo
+# MODEL BET BRAZIL
 
 Projeto demonstrativo de interface para um catálogo de jogos, com contas de usuários, painel administrativo e fichas virtuais sem valor financeiro.
 
