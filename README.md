@@ -16,8 +16,8 @@ O projeto é destinado a demonstrações. Jogos, pagamentos, depósitos e saques
 Requisitos: Node.js 20 ou superior.
 
 ```bash
-git clone https://github.com/Eltondms2007/pixdebet-family-demo.git
-cd pixdebet-family-demo
+git clone https://github.com/Eltondms2007/bet-model-brasil.git
+cd bet-model-brasil
 npm start
 ```
 
